@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - images/*
 
 website:
   title: "European Football Analytics (2021–2022)"
@@ -21,6 +23,7 @@ website:
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: false
 
 execute:

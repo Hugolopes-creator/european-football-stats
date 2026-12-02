@@ -113,7 +113,28 @@ ggplotly(p_club_style, tooltip = "text", height = 500) |>
 
 ## 3. Star Dependence vs. Shared Scoring Among Europe's Top 15 Attacks
 
+:::: {.columns}
+
+::: {.column width="60%"}
 Even among Europe's highest-scoring clubs, goals are distributed very differently. **Bayern Munich** (2.71 goals/match) and **Real Madrid** (2.11 goals/match) leaned heavily on Ballon d'Or contenders Robert Lewandowski (35 league goals) and Karim Benzema (27 league goals), whereas **Manchester City** won the Premier League with **eight different players scoring 5+ goals** and no single player exceeding 15.
+:::
+
+::: {.column width="40%"}
+```{=html}
+<div class="player-showcase">
+  <div class="player-card">
+    <img src="images/lewandowski.jpg" alt="Robert Lewandowski">
+    <div class="player-card-caption"><strong>R. Lewandowski</strong>35 League Goals</div>
+  </div>
+  <div class="player-card">
+    <img src="images/benzema.jpg" alt="Karim Benzema">
+    <div class="player-card-caption"><strong>Karim Benzema</strong>27 League Goals</div>
+  </div>
+</div>
+```
+:::
+
+::::
 
 ```{r}
 top15_long <- clubs |>

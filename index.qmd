@@ -85,6 +85,9 @@ ggplotly(p_home, tooltip = "text", height = 560) |>
   )
 ```
 
+:::: {.columns}
+
+::: {.column width="56%"}
 Across **2,920 individual players** in the Premier League, La Liga, Serie A, Bundesliga, and Ligue 1 during the 2021–2022 season, total goal contributions (goals plus assists) rise steadily with playing time, but the rate of production depends heavily on position. Elite forwards separate sharply from the rest of the field—led by Kylian Mbappé (46 goal contributions), Karim Benzema (39), Robert Lewandowski (38), and Mohamed Salah (36)—while midfielders form a middle tier and defenders and goalkeepers rarely exceed five contributions even with over 3,000 minutes played.
 
 ### Explore the Site
@@ -93,3 +96,29 @@ Across **2,920 individual players** in the Premier League, La Liga, Serie A, Bun
 - **[Position & Age](analysis.qmd):** Examine how primary position and age shape total output and per-90 efficiency.
 - **[Finishers & Playmakers](playmaking.qmd):** Break down clinical shot conversion (`G/Sh`), Shot-Creating Actions (`SCA`), and progressive passing vs. ball-carrying.
 - **[Scouting Explorer](explorer.qmd):** Filter by league, club, position, age, and minutes played to scout and compare any player in the database.
+:::
+
+::: {.column width="44%"}
+```{=html}
+<div class="player-showcase">
+  <div class="player-card">
+    <img src="images/mbappe.jpg" alt="Kylian Mbappé">
+    <div class="player-card-caption"><strong>Kylian Mbappé</strong>PSG · 46 G+A</div>
+  </div>
+  <div class="player-card">
+    <img src="images/benzema.jpg" alt="Karim Benzema">
+    <div class="player-card-caption"><strong>Karim Benzema</strong>Real Madrid · 39 G+A</div>
+  </div>
+  <div class="player-card">
+    <img src="images/lewandowski.jpg" alt="Robert Lewandowski">
+    <div class="player-card-caption"><strong>R. Lewandowski</strong>Bayern · 38 G+A</div>
+  </div>
+  <div class="player-card">
+    <img src="images/salah.jpg" alt="Mohamed Salah">
+    <div class="player-card-caption"><strong>Mohamed Salah</strong>Liverpool · 36 G+A</div>
+  </div>
+</div>
+```
+:::
+
+::::

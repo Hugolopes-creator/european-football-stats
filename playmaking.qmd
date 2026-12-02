@@ -38,7 +38,28 @@ Raw goal and assist totals tell us *how much* a player produced, but underlying 
 
 ## 1. Volume Shooters vs. Clinical Finishers (10+ Goal Scorers)
 
+:::: {.columns}
+
+::: {.column width="60%"}
 Among players who scored at least **10 league goals** in 2021–2022, two paths to the Golden Boot stand out. Volume strikers like **Robert Lewandowski** (4.80 shots/90, 35 goals) and **Mohamed Salah** (4.36 shots/90, 23 goals) generate relentless shot attempts, whereas clinical finishers like **Son Heung-min** (2.57 shots/90, converting **27%** of his non-penalty shots for 23 goals) and **Wissam Ben Yedder** (2.31 shots/90, **26%** conversion, 25 goals) score nearly as often on roughly half the shot volume.
+:::
+
+::: {.column width="40%"}
+```{=html}
+<div class="player-showcase">
+  <div class="player-card">
+    <img src="images/salah.jpg" alt="Mohamed Salah">
+    <div class="player-card-caption"><strong>Mohamed Salah</strong>4.36 Sh/90 · 23 Goals</div>
+  </div>
+  <div class="player-card">
+    <img src="images/son.jpg" alt="Son Heung-min">
+    <div class="player-card-caption"><strong>Son Heung-min</strong>27% G/Sh · 23 Goals</div>
+  </div>
+</div>
+```
+:::
+
+::::
 
 ```{r}
 scorers <- outfield |>
@@ -89,11 +110,32 @@ ggplotly(p_finish, tooltip = "text", height = 480) |>
 
 ## 2. Attacking Archetypes: Pure Poachers, Playmakers, and Complete Superstars
 
+:::: {.columns}
+
+::: {.column width="60%"}
 FBref's **Shot-Creating Actions (`SCA`)** measures the two offensive actions—such as live passes, dribbles, or fouled take-ons—directly leading to a shot. Plotting **Shots per 90** against **SCA per 90** separates Europe's attacking regulars into clear roles:
 
 - **Top-Left (Pure Creators):** **Dimitri Payet** (6.53 SCA/90), **Kevin De Bruyne** (5.67 SCA/90), and fullback **Trent Alexander-Arnold** (4.73 SCA/90) orchestrate attacks for teammates rather than shooting frequently themselves.
 - **Bottom-Right (Box Poachers):** Strikers like **Ciro Immobile** and **Erling Haaland** focus their touches on finishing inside the penalty area.
 - **Top-Right (Dual-Threat Superstars):** **Kylian Mbappé** (4.29 shots/90, 5.12 SCA/90), **Karim Benzema**, and **Lionel Messi** both finish and create at elite rates.
+:::
+
+::: {.column width="40%"}
+```{=html}
+<div class="player-showcase">
+  <div class="player-card">
+    <img src="images/debruyne.jpg" alt="Kevin De Bruyne">
+    <div class="player-card-caption"><strong>Kevin De Bruyne</strong>5.67 SCA/90 · Man City</div>
+  </div>
+  <div class="player-card">
+    <img src="images/haaland.jpg" alt="Erling Haaland">
+    <div class="player-card-caption"><strong>Erling Haaland</strong>Box Finisher · Dortmund</div>
+  </div>
+</div>
+```
+:::
+
+::::
 
 ```{r}
 p_archetype <- outfield |>
@@ -130,7 +172,28 @@ ggplotly(p_archetype, tooltip = "text", height = 490) |>
 
 ## 3. Ball Progression Styles: Passers vs. Ball-Carriers
 
+:::: {.columns}
+
+::: {.column width="60%"}
 Before a shot or assist even happens, teams have to move the ball toward the opponent's goal. Comparing **Progressive Passes per 90 (`PasProg`)**—completed passes moving the ball at least 10 yards closer to goal—with **Progressive Carries per 90 (`CarProg`)**—dribbles moving the ball toward goal—reveals two completely different ways to break down defenses. Electric wingers like **Vinícius Júnior** (14.2 progressive carries/90) and **Allan Saint-Maximin** drive past defenders at their feet, deep playmakers like **Toni Kroos** and **Trent Alexander-Arnold** (8.77 progressive passes/90) slice lines with passing, and **Lionel Messi** sits in a corner almost by himself (10.2 progressive passes/90 *and* 12.1 progressive carries/90).
+:::
+
+::: {.column width="40%"}
+```{=html}
+<div class="player-showcase">
+  <div class="player-card">
+    <img src="images/vinicius.jpg" alt="Vinícius Júnior">
+    <div class="player-card-caption"><strong>Vinícius Júnior</strong>14.2 Prog Carries/90</div>
+  </div>
+  <div class="player-card">
+    <img src="images/messi.jpg" alt="Lionel Messi">
+    <div class="player-card-caption"><strong>Lionel Messi</strong>10.2 Pass · 12.1 Carry</div>
+  </div>
+</div>
+```
+:::
+
+::::
 
 ```{r}
 p_prog <- outfield |>
